@@ -2641,5 +2641,326 @@
       ]
     },
     "artwork_id": "lv-artwork-blue-city"
+  },
+  {
+    "title": "Face between two columns of marks",
+    "slug": "face-between-two-columns-of-marks",
+    "original_title": null,
+    "proposed_title": null,
+    "classification": {
+      "type": "sketch",
+      "confidence": 0.7
+    },
+    "curatorial_status": "curatorial-review",
+    "subjects": [
+      "visages-masks"
+    ],
+    "motifs": [
+      {
+        "id": "eyes-gaze",
+        "confidence": 0.5
+      }
+    ],
+    "themes": [],
+    "constellations": [],
+    "relationships": [],
+    "assets": [
+      {
+        "role": "primary",
+        "path": "/posts/face-between-two-columns-of-marks/image.jpg",
+        "original_filename": "image-1.jpg (chat attachment)",
+        "asset_capture_date": null,
+        "confidence": 0.95,
+        "alt": "Loose pencil line drawing across a sketchbook spread: a face with two eyes and overlapping circular outlines at the centre, flanked by columns of looped scribbled marks and diagonal strokes."
+      }
+    ],
+    "provenance": {
+      "artwork_creation_date": null,
+      "notes": "Photo supplied via chat, downscaled to <=2000px; true original filename and date unrecorded. Title proposed by GitHub Copilot and approved by Sean, 29 Nov 2026. Identified as a new work by Sean. Subject/motif provisional. Date in post front matter is a publication date only.",
+      "source_records": [
+        "artist-supplied-2026-11"
+      ]
+    },
+    "artwork_id": "lv-artwork-face-between-two-columns-of-marks"
+  },
+  {
+    "title": "Two faces on blue and red ground",
+    "slug": "two-faces-on-blue-and-red-ground",
+    "original_title": null,
+    "proposed_title": null,
+    "classification": {
+      "type": "drawing",
+      "confidence": 0.5
+    },
+    "curatorial_status": "curatorial-review",
+    "subjects": [
+      "visages-masks"
+    ],
+    "motifs": [
+      {
+        "id": "eyes-gaze",
+        "confidence": 0.5
+      }
+    ],
+    "themes": [],
+    "constellations": [],
+    "relationships": [],
+    "assets": [
+      {
+        "role": "primary",
+        "path": "/posts/two-faces-on-blue-and-red-ground/image.jpg",
+        "original_filename": "image-2.jpg (chat attachment)",
+        "asset_capture_date": null,
+        "confidence": 0.95,
+        "alt": "Black ink line drawing of two interlocking head outlines, each with one eye, over soft blue, yellow and red colour fields inside a dark border, with scribbled hatching at the left and lower right."
+      }
+    ],
+    "provenance": {
+      "artwork_creation_date": null,
+      "notes": "Photo supplied via chat, downscaled to <=2000px; true original filename and date unrecorded. Title proposed by GitHub Copilot and approved by Sean, 29 Nov 2026. Identified as a new work by Sean. Subject/motif provisional. Date in post front matter is a publication date only.",
+      "source_records": [
+        "artist-supplied-2026-11"
+      ]
+    },
+    "artwork_id": "lv-artwork-two-faces-on-blue-and-red-ground"
+  },
+  {
+    "title": "Scribbled faces with wavy border",
+    "slug": "scribbled-faces-with-wavy-border",
+    "original_title": null,
+    "proposed_title": null,
+    "classification": {
+      "type": "sketch",
+      "confidence": 0.7
+    },
+    "curatorial_status": "curatorial-review",
+    "subjects": [
+      "visages-masks"
+    ],
+    "motifs": [],
+    "themes": [],
+    "constellations": [],
+    "relationships": [],
+    "assets": [
+      {
+        "role": "primary",
+        "path": "/posts/scribbled-faces-with-wavy-border/image.jpg",
+        "original_filename": "image-3.jpg (chat attachment)",
+        "asset_capture_date": null,
+        "confidence": 0.95,
+        "alt": "Dense pencil scribbling across a sketchbook spread forming faint face-like shapes around the gutter, a dark shaded mass at right, small clusters at the bottom, and a wavy line along the page edges."
+      }
+    ],
+    "provenance": {
+      "artwork_creation_date": null,
+      "notes": "Photo supplied via chat, downscaled to <=2000px; true original filename and date unrecorded. Title proposed by GitHub Copilot and approved by Sean, 29 Nov 2026. Identified as a new work by Sean. Subject/motif provisional. Date in post front matter is a publication date only.",
+      "source_records": [
+        "artist-supplied-2026-11"
+      ]
+    },
+    "artwork_id": "lv-artwork-scribbled-faces-with-wavy-border"
+  },
+  {
+    "title": "Diagonal street and tower",
+    "slug": "diagonal-street-and-tower",
+    "original_title": null,
+    "proposed_title": null,
+    "classification": {
+      "type": "sketch",
+      "confidence": 0.8
+    },
+    "curatorial_status": "curatorial-review",
+    "subjects": [
+      "composite-worlds"
+    ],
+    "motifs": [],
+    "themes": [],
+    "constellations": [],
+    "relationships": [
+      {
+        "type": "shares-motif-with",
+        "target_slug": "street-study"
+      },
+      {
+        "type": "shares-motif-with",
+        "target_slug": "street-perspective"
+      }
+    ],
+    "assets": [
+      {
+        "role": "primary",
+        "path": "/posts/diagonal-street-and-tower/image.jpg",
+        "original_filename": "image-4.jpg (chat attachment)",
+        "asset_capture_date": null,
+        "confidence": 0.95,
+        "alt": "Black pen line drawing across a sketchbook spread: two long diagonal lines receding from upper left, with trees and a tall tower-like building at right and small lamp posts along the road."
+      }
+    ],
+    "provenance": {
+      "artwork_creation_date": null,
+      "notes": "Photo supplied via chat, downscaled to <=2000px; true original filename and date unrecorded. Title proposed by GitHub Copilot and approved by Sean, 29 Nov 2026. Identified as a new work by Sean. Subject/motif provisional. Date in post front matter is a publication date only.",
+      "source_records": [
+        "artist-supplied-2026-11"
+      ]
+    },
+    "artwork_id": "lv-artwork-diagonal-street-and-tower"
+  },
+  {
+    "title": "Pencil figures and watercolor head",
+    "slug": "pencil-figures-and-watercolor-head",
+    "original_title": null,
+    "proposed_title": null,
+    "classification": {
+      "type": "sketch",
+      "confidence": 0.75
+    },
+    "curatorial_status": "curatorial-review",
+    "subjects": [
+      "figures-bodies"
+    ],
+    "motifs": [
+      {
+        "id": "figures-bodies",
+        "confidence": 0.5
+      }
+    ],
+    "themes": [],
+    "constellations": [],
+    "relationships": [],
+    "assets": [
+      {
+        "role": "primary",
+        "path": "/posts/pencil-figures-and-watercolor-head/image.jpg",
+        "original_filename": "image-5.jpg (chat attachment)",
+        "asset_capture_date": null,
+        "confidence": 0.95,
+        "alt": "Sketchbook spread: at left, two pencil clusters of angular standing figures; at right, a dense pen-scribbled bearded head with red, ochre, green and brown watercolor patches under blue washes, and a seated figure at the upper right."
+      }
+    ],
+    "provenance": {
+      "artwork_creation_date": null,
+      "notes": "Photo supplied via chat, downscaled to <=2000px; true original filename and date unrecorded. Title proposed by GitHub Copilot and approved by Sean, 29 Nov 2026. Identified as a new work by Sean. Subject/motif provisional. Date in post front matter is a publication date only.",
+      "source_records": [
+        "artist-supplied-2026-11"
+      ]
+    },
+    "artwork_id": "lv-artwork-pencil-figures-and-watercolor-head"
+  },
+  {
+    "title": "Head, figure and house",
+    "slug": "head-figure-and-house",
+    "original_title": null,
+    "proposed_title": null,
+    "classification": {
+      "type": "sketch",
+      "confidence": 0.75
+    },
+    "curatorial_status": "curatorial-review",
+    "subjects": [
+      "composite-worlds"
+    ],
+    "motifs": [],
+    "themes": [],
+    "constellations": [],
+    "relationships": [],
+    "assets": [
+      {
+        "role": "primary",
+        "path": "/posts/head-figure-and-house/image.jpg",
+        "original_filename": "image-6.jpg (chat attachment)",
+        "asset_capture_date": null,
+        "confidence": 0.95,
+        "alt": "Sketchbook spread in black pen: at left a scribbled head and a small standing figure over faint orange crayon strokes; at right a gabled house with a tower, a road, and cross-hatched trees."
+      }
+    ],
+    "provenance": {
+      "artwork_creation_date": null,
+      "notes": "Photo supplied via chat, downscaled to <=2000px; true original filename and date unrecorded. Title proposed by GitHub Copilot and approved by Sean, 29 Nov 2026. Identified as a new work by Sean. Subject/motif provisional. Date in post front matter is a publication date only.",
+      "source_records": [
+        "artist-supplied-2026-11"
+      ]
+    },
+    "artwork_id": "lv-artwork-head-figure-and-house"
+  },
+  {
+    "title": "Green blocks under orange sky",
+    "slug": "green-blocks-under-orange-sky",
+    "original_title": null,
+    "proposed_title": null,
+    "classification": {
+      "type": "sketch",
+      "confidence": 0.75
+    },
+    "curatorial_status": "curatorial-review",
+    "subjects": [
+      "composite-worlds"
+    ],
+    "motifs": [],
+    "themes": [],
+    "constellations": [],
+    "relationships": [],
+    "assets": [
+      {
+        "role": "primary",
+        "path": "/posts/green-blocks-under-orange-sky/image.jpg",
+        "original_filename": "image-7.jpg (chat attachment)",
+        "asset_capture_date": null,
+        "confidence": 0.95,
+        "alt": "Watercolor and pen study framed by a pencil border: a blue and orange sky above two green blocks and a grey-blue column, with ochre bands and a small dark figure between them."
+      }
+    ],
+    "provenance": {
+      "artwork_creation_date": null,
+      "notes": "Photo supplied via chat, downscaled to <=2000px; true original filename and date unrecorded. Title proposed by GitHub Copilot and approved by Sean, 29 Nov 2026. Identified as a new work by Sean. Subject/motif provisional. Date in post front matter is a publication date only.",
+      "source_records": [
+        "artist-supplied-2026-11"
+      ]
+    },
+    "artwork_id": "lv-artwork-green-blocks-under-orange-sky"
+  },
+  {
+    "title": "Street with walker and dog",
+    "slug": "street-with-walker-and-dog",
+    "original_title": null,
+    "proposed_title": null,
+    "classification": {
+      "type": "sketch",
+      "confidence": 0.8
+    },
+    "curatorial_status": "curatorial-review",
+    "subjects": [
+      "composite-worlds"
+    ],
+    "motifs": [],
+    "themes": [],
+    "constellations": [],
+    "relationships": [
+      {
+        "type": "shares-motif-with",
+        "target_slug": "street-study"
+      },
+      {
+        "type": "shares-motif-with",
+        "target_slug": "street-perspective"
+      }
+    ],
+    "assets": [
+      {
+        "role": "primary",
+        "path": "/posts/street-with-walker-and-dog/image.jpg",
+        "original_filename": "image-8.jpg (chat attachment)",
+        "asset_capture_date": null,
+        "confidence": 0.95,
+        "alt": "Black pen line drawing across a sketchbook spread: converging street lines between buildings, several thin lamp-post figures, and a small walking person with a dog near the centre."
+      }
+    ],
+    "provenance": {
+      "artwork_creation_date": null,
+      "notes": "Photo supplied via chat, downscaled to <=2000px; true original filename and date unrecorded. Title proposed by GitHub Copilot and approved by Sean, 29 Nov 2026. Identified as a new work by Sean. Subject/motif provisional. Date in post front matter is a publication date only.",
+      "source_records": [
+        "artist-supplied-2026-11"
+      ]
+    },
+    "artwork_id": "lv-artwork-street-with-walker-and-dog"
   }
 ]
