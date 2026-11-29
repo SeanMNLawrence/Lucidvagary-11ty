@@ -427,7 +427,8 @@ module.exports = function (eleventyConfig) {
     const hero = posts.find((p) => p.data.featured === true) || posts[0];
     const used = new Set(hero ? [hero.url] : []);
 
-    const recent = posts.filter((p) => !used.has(p.url)).slice(0, 3);
+    const candidates = posts.filter((p) => !used.has(p.url));
+    const recent = [...candidates.filter((p) => p.data.pinned), ...candidates.filter((p) => !p.data.pinned)].slice(0, 3);
     recent.forEach((p) => used.add(p.url));
 
     const tagSet = new Set();
