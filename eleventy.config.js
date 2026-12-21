@@ -274,12 +274,18 @@ module.exports = function (eleventyConfig) {
         .filter((post) => post.data.image)
         .map((post) => [post.data.image, post.date])
     );
-    return artworkArchive.items.map((artwork) => ({
+    // Newest first; same-day batches keep the most recently catalogued work first, undated works last.
+    return artworkArchive.items.map((artwork, index) => ({
       ...artwork,
+      archiveIndex: index,
       archiveDate: artwork.provenance.artwork_creation_date ||
         datesByImage.get(artwork.primaryAsset.path) ||
         null,
-    }));
+    })).sort((a, b) => {
+      const aTime = a.archiveDate ? new Date(a.archiveDate).getTime() : -Infinity;
+      const bTime = b.archiveDate ? new Date(b.archiveDate).getTime() : -Infinity;
+      return bTime === aTime ? b.archiveIndex - a.archiveIndex : bTime - aTime;
+    });
   });
 
   eleventyConfig.addCollection("compositeArtworks", function () {
