@@ -55,7 +55,7 @@ module.exports = function (eleventyConfig) {
     },
     artwork: {
       widths: [640, 960, 1280, 1920],
-      sizes: "(max-width: 767px) 92vw, (max-width: 1279px) 72vw, 960px",
+      sizes: "(max-width: 767px) 92vw, (max-width: 1279px) 72vw, 1400px",
     },
   };
   const imageMetadataCache = new Map();

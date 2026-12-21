@@ -200,5 +200,41 @@
       });
     })();
   </script>
+  <script>
+    // Click an artwork image to view it full-screen; click again to zoom to full size.
+    (function () {
+      var images = document.querySelectorAll(".post-image img, .artwork-primary-image img");
+      if (!images.length || typeof HTMLDialogElement === "undefined") return;
+      var dialog = document.createElement("dialog");
+      dialog.className = "lightbox";
+      dialog.setAttribute("aria-label", "Enlarged image");
+      var close = document.createElement("button");
+      close.type = "button";
+      close.className = "lightbox-close";
+      close.textContent = "Close";
+      var big = document.createElement("img");
+      dialog.appendChild(close);
+      dialog.appendChild(big);
+      document.body.appendChild(dialog);
+      function largest(img) {
+        var set = (img.getAttribute("srcset") || "").split(",").map(function (s) { return s.trim().split(" ")[0]; }).filter(Boolean);
+        return set.length ? set[set.length - 1] : img.currentSrc || img.src;
+      }
+      Array.prototype.forEach.call(images, function (img) {
+        img.addEventListener("click", function () {
+          big.src = largest(img);
+          big.alt = img.alt;
+          dialog.classList.remove("is-zoomed");
+          dialog.showModal();
+        });
+      });
+      big.addEventListener("click", function (e) {
+        e.stopPropagation();
+        dialog.classList.toggle("is-zoomed");
+      });
+      close.addEventListener("click", function () { dialog.close(); });
+      dialog.addEventListener("click", function () { dialog.close(); });
+    })();
+  </script>
 </body>
 </html>
