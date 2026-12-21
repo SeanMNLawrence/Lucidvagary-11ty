@@ -7,4 +7,5 @@ artworkId: "lv-artwork-pink-haired-woman-among-caricatured-faces"
 medium: ["ink", "watercolor", "pastel", "pencil"]
 stage: spore
 image: "/posts/pink-haired-woman-among-caricatured-faces/image.jpg"
+pinned: true
 ---
