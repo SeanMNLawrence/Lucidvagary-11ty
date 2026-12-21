@@ -2962,5 +2962,150 @@
       ]
     },
     "artwork_id": "lv-artwork-street-with-walker-and-dog"
+  },
+  {
+    "title": "Horned creature and skull-faced moon",
+    "slug": "horned-creature-and-skull-faced-moon",
+    "original_title": null,
+    "proposed_title": null,
+    "classification": { "type": "drawing", "confidence": 0.5 },
+    "curatorial_status": "curatorial-review",
+    "subjects": ["animals-hybrids"],
+    "motifs": [{ "id": "eyes-gaze", "confidence": 0.5 }],
+    "themes": [],
+    "constellations": [],
+    "relationships": [],
+    "assets": [
+      {
+        "role": "primary",
+        "path": "/posts/horned-creature-and-skull-faced-moon/image.jpg",
+        "original_filename": "image-1.jpg (chat attachment, batch 2)",
+        "asset_capture_date": null,
+        "confidence": 0.95,
+        "alt": "Ink and watercolor drawing of a horned, toothy creature with dark eyes in olive green at lower left, beside a pale green circle containing a line-drawn skull-like face, against orange, blue, pink and ochre washes inside a scribbled dark border; a yellow ribbon runs down the left edge."
+      }
+    ],
+    "provenance": {
+      "artwork_creation_date": null,
+      "notes": "Photo supplied via chat, downscaled to <=2000px; true original filename and date unrecorded. Title proposed by GitHub Copilot and approved by Sean, 21 Dec 2026. Subject/motif provisional. Photographed in a bound sketchbook with ribbon visible; no crop applied. Date in post front matter is a publication date only.",
+      "source_records": ["artist-supplied-2026-12"]
+    },
+    "artwork_id": "lv-artwork-horned-creature-and-skull-faced-moon"
+  },
+  {
+    "title": "Scribbled figures on blue and charcoal horizon",
+    "slug": "scribbled-figures-on-blue-and-charcoal-horizon",
+    "original_title": null,
+    "proposed_title": null,
+    "classification": { "type": "sketch", "confidence": 0.5 },
+    "curatorial_status": "curatorial-review",
+    "subjects": ["composite-worlds"],
+    "motifs": [{ "id": "figures-bodies", "confidence": 0.4 }],
+    "themes": [],
+    "constellations": [],
+    "relationships": [],
+    "assets": [
+      {
+        "role": "primary",
+        "path": "/posts/scribbled-figures-on-blue-and-charcoal-horizon/image.jpg",
+        "original_filename": "image-2.jpg (chat attachment, batch 2)",
+        "asset_capture_date": null,
+        "confidence": 0.95,
+        "alt": "Two-page spread: blue, orange and yellow pastel on the left and black charcoal smudges on the right, with a row of small scribbled ink figures standing along a horizon line across the top of both pages."
+      }
+    ],
+    "provenance": {
+      "artwork_creation_date": null,
+      "notes": "Photo supplied via chat, downscaled to <=2000px; true original filename and date unrecorded. Title proposed by GitHub Copilot and approved by Sean, 21 Dec 2026. Published as one work spanning the two-page spread, as confirmed by Sean. Subject/motif provisional. Photo has a cool colour cast, not corrected. Date in post front matter is a publication date only.",
+      "source_records": ["artist-supplied-2026-12"]
+    },
+    "artwork_id": "lv-artwork-scribbled-figures-on-blue-and-charcoal-horizon"
+  },
+  {
+    "title": "Pink-haired woman among caricatured faces",
+    "slug": "pink-haired-woman-among-caricatured-faces",
+    "original_title": null,
+    "proposed_title": null,
+    "classification": { "type": "drawing", "confidence": 0.5 },
+    "curatorial_status": "curatorial-review",
+    "subjects": ["visages-masks"],
+    "motifs": [{ "id": "eyes-gaze", "confidence": 0.6 }],
+    "themes": [],
+    "constellations": [],
+    "relationships": [],
+    "assets": [
+      {
+        "role": "primary",
+        "path": "/posts/pink-haired-woman-among-caricatured-faces/image.jpg",
+        "original_filename": "image-3.jpg (chat attachment, batch 2)",
+        "asset_capture_date": null,
+        "confidence": 0.95,
+        "alt": "Two-page spread: a woman with pink hair and an orange sweater looks out at the viewer, flanked by caricatured animal-like and elderly faces with raised fists, in front of a row of colored buildings and large eyes along the top, on an orange ground."
+      }
+    ],
+    "provenance": {
+      "artwork_creation_date": null,
+      "notes": "Photo supplied via chat, downscaled to <=2000px; true original filename and date unrecorded. Title proposed by GitHub Copilot and approved by Sean, 21 Dec 2026. Published as one work spanning the two-page spread, as confirmed by Sean. Subject/motif provisional. Printed text is visible at the top-left edge of the page; no crop applied. Date in post front matter is a publication date only.",
+      "source_records": ["artist-supplied-2026-12"]
+    },
+    "artwork_id": "lv-artwork-pink-haired-woman-among-caricatured-faces"
+  },
+  {
+    "title": "Lion with octopus body",
+    "slug": "lion-with-octopus-body",
+    "original_title": null,
+    "proposed_title": null,
+    "classification": { "type": "drawing", "confidence": 0.55 },
+    "curatorial_status": "curatorial-review",
+    "subjects": ["animals-hybrids"],
+    "motifs": [{ "id": "eyes-gaze", "confidence": 0.4 }],
+    "themes": [],
+    "constellations": [],
+    "relationships": [],
+    "assets": [
+      {
+        "role": "primary",
+        "path": "/posts/lion-with-octopus-body/image.jpg",
+        "original_filename": "image-4.jpg (chat attachment, batch 2)",
+        "asset_capture_date": null,
+        "confidence": 0.95,
+        "alt": "Tall folded page: a lion's head above an octopus-like body with eight tentacles, joined at the fold, on a blue striped background with a yellow border and a red heart in each corner."
+      }
+    ],
+    "provenance": {
+      "artwork_creation_date": null,
+      "notes": "Photo supplied via chat, downscaled to <=2000px; true original filename and date unrecorded. Title proposed by GitHub Copilot and approved by Sean, 21 Dec 2026. Subject/motif provisional. Photographed on a dark surface; no crop applied. No constellation or relationship assigned.",
+      "source_records": ["artist-supplied-2026-12"]
+    },
+    "artwork_id": "lv-artwork-lion-with-octopus-body"
+  },
+  {
+    "title": "Small face beneath orange swirl",
+    "slug": "small-face-beneath-orange-swirl",
+    "original_title": null,
+    "proposed_title": null,
+    "classification": { "type": "drawing", "confidence": 0.5 },
+    "curatorial_status": "curatorial-review",
+    "subjects": ["visages-masks"],
+    "motifs": [{ "id": "eyes-gaze", "confidence": 0.4 }],
+    "themes": [],
+    "constellations": [],
+    "relationships": [],
+    "assets": [
+      {
+        "role": "primary",
+        "path": "/posts/small-face-beneath-orange-swirl/image.jpg",
+        "original_filename": "image-5.jpg (chat attachment, batch 2)",
+        "asset_capture_date": null,
+        "confidence": 0.95,
+        "alt": "Mixed-media drawing of a small pale face with a dark nose and closed mouth at lower right, beneath a large orange and yellow swirl, with a fringe of ink lines, grey pencil shading on the left and blue and red striped bands at the right."
+      }
+    ],
+    "provenance": {
+      "artwork_creation_date": null,
+      "notes": "Photo supplied via chat, downscaled to <=2000px; true original filename and date unrecorded. Title proposed by GitHub Copilot and approved by Sean, 21 Dec 2026. Subject/motif provisional. A handwritten mark at the lower edge may be a date; not transcribed. Orientation as supplied (EXIF 1); not rotated.",
+      "source_records": ["artist-supplied-2026-12"]
+    },
+    "artwork_id": "lv-artwork-small-face-beneath-orange-swirl"
   }
 ]
