@@ -7,4 +7,5 @@ artworkId: "lv-artwork-horned-creature-and-skull-faced-moon"
 medium: ["ink", "watercolor", "pencil"]
 stage: spore
 image: "/posts/horned-creature-and-skull-faced-moon/image.jpg"
+pinned: true
 ---
