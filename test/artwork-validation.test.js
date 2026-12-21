@@ -11,11 +11,11 @@ const { relatedArtworks } = require("../src/_data/artworkRelations");
 
 const validationVocabulary = { ...vocabulary, constellations };
 
-test("catalogue has 76 unique artworks and 77 assigned digital assets", () => {
-  assert.equal(records.length, 76);
-  assert.equal(records.reduce((count, artwork) => count + artwork.assets.length, 0), 77);
-  assert.equal(new Set(records.map((artwork) => artwork.slug)).size, 76);
-  assert.equal(new Set(records.map((artwork) => artwork.artwork_id)).size, 76);
+test("catalogue has 77 unique artworks and 80 assigned digital assets", () => {
+  assert.equal(records.length, 77);
+  assert.equal(records.reduce((count, artwork) => count + artwork.assets.length, 0), 80);
+  assert.equal(new Set(records.map((artwork) => artwork.slug)).size, 77);
+  assert.equal(new Set(records.map((artwork) => artwork.artwork_id)).size, 77);
   assert.ok(records.every((artwork) => artwork.artwork_id.startsWith("lv-artwork-")));
   assert.equal(records.some((artwork) => artwork.slug === "sketch-003"), false);
   assert.equal(records.find((artwork) => artwork.slug === "cthonic-eye").title, "Cthonic Eye");
