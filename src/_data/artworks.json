@@ -3051,8 +3051,8 @@
     "artwork_id": "lv-artwork-pink-haired-woman-among-caricatured-faces"
   },
   {
-    "title": "Lion with octopus body",
-    "slug": "lion-with-octopus-body",
+    "title": "Lion with cuttlefish body",
+    "slug": "lion-with-cuttlefish-body",
     "original_title": null,
     "proposed_title": null,
     "classification": { "type": "drawing", "confidence": 0.55 },
@@ -3065,11 +3065,11 @@
     "assets": [
       {
         "role": "primary",
-        "path": "/posts/lion-with-octopus-body/image.jpg",
+        "path": "/posts/lion-with-cuttlefish-body/image.jpg",
         "original_filename": "image-4.jpg (chat attachment, batch 2)",
         "asset_capture_date": null,
         "confidence": 0.95,
-        "alt": "Tall folded page: a lion's head above an octopus-like body with eight tentacles, joined at the fold, on a blue striped background with a yellow border and a red heart in each corner."
+        "alt": "Tall folded page: a lion's head above a cuttlefish body with trailing tentacles, joined at the fold, on a blue striped background with a yellow border and a red heart in each corner."
       }
     ],
     "provenance": {
@@ -3077,7 +3077,7 @@
       "notes": "Photo supplied via chat, downscaled to <=2000px; true original filename and date unrecorded. Title proposed by GitHub Copilot and approved by Sean, 21 Dec 2026. Subject/motif provisional. Photographed on a dark surface; no crop applied. No constellation or relationship assigned.",
       "source_records": ["artist-supplied-2026-12"]
     },
-    "artwork_id": "lv-artwork-lion-with-octopus-body"
+    "artwork_id": "lv-artwork-lion-with-cuttlefish-body"
   },
   {
     "title": "Small face beneath orange swirl",
