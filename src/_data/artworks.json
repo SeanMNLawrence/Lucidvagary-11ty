@@ -2979,15 +2979,23 @@
       {
         "role": "primary",
         "path": "/posts/horned-creature-and-skull-faced-moon/image.jpg",
+        "original_filename": "image-5.jpg (chat attachment, batch 3)",
+        "asset_capture_date": null,
+        "confidence": 0.95,
+        "alt": "Ink and watercolor drawing of a horned, toothy creature with dark eyes in olive green at lower left, beside a pale green circle containing a line-drawn skull-like face, against orange, blue, pink and ochre washes inside a scribbled dark border."
+      },
+      {
+        "role": "alternate",
+        "path": "/posts/horned-creature-and-skull-faced-moon/image-earlier-photo.jpg",
         "original_filename": "image-1.jpg (chat attachment, batch 2)",
         "asset_capture_date": null,
         "confidence": 0.95,
-        "alt": "Ink and watercolor drawing of a horned, toothy creature with dark eyes in olive green at lower left, beside a pale green circle containing a line-drawn skull-like face, against orange, blue, pink and ochre washes inside a scribbled dark border; a yellow ribbon runs down the left edge."
+        "alt": "Earlier photograph of the same drawing, taken in the bound sketchbook with a yellow ribbon along the left edge."
       }
     ],
     "provenance": {
       "artwork_creation_date": null,
-      "notes": "Photo supplied via chat, downscaled to <=2000px; true original filename and date unrecorded. Title proposed by GitHub Copilot and approved by Sean, 21 Dec 2026. Subject/motif provisional. Photographed in a bound sketchbook with ribbon visible; no crop applied. Date in post front matter is a publication date only.",
+      "notes": "Photo supplied via chat, downscaled to <=2000px; true original filename and date unrecorded. Title proposed by GitHub Copilot and approved by Sean, 21 Dec 2026. Subject/motif provisional. Primary image replaced 21 Dec 2026 with a cleaner photograph supplied by Sean; the earlier photograph (sketchbook with ribbon visible) is retained as an alternate. Date in post front matter is a publication date only.",
       "source_records": ["artist-supplied-2026-12"]
     },
     "artwork_id": "lv-artwork-horned-creature-and-skull-faced-moon"
