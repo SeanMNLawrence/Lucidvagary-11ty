@@ -3040,12 +3040,20 @@
         "original_filename": "image-3.jpg (chat attachment, batch 2)",
         "asset_capture_date": null,
         "confidence": 0.95,
-        "alt": "Two-page spread: a woman with pink hair and an orange sweater looks out at the viewer, flanked by caricatured animal-like and elderly faces with raised fists, in front of a row of colored buildings and large eyes along the top, on an orange ground."
+        "alt": "Two-page spread: a woman with pink hair and an orange sweater looks out at the viewer, flanked by caricatured animal-like and elderly faces with raised fists, in front of a row of colored buildings with white dots for windows and large eyes along the top, on an orange ground."
+      },
+      {
+        "role": "alternate",
+        "path": "/posts/pink-haired-woman-among-caricatured-faces/image-earlier-state.jpg",
+        "original_filename": "image-3.jpg (chat attachment, batch 2)",
+        "asset_capture_date": null,
+        "confidence": 0.95,
+        "alt": "Earlier photograph of the same spread, before white dots were added to the buildings and a white flower to the right-hand background."
       }
     ],
     "provenance": {
       "artwork_creation_date": null,
-      "notes": "Photo supplied via chat, downscaled to <=2000px; true original filename and date unrecorded. Title proposed by GitHub Copilot and approved by Sean, 21 Dec 2026. Published as one work spanning the two-page spread, as confirmed by Sean. Subject/motif provisional. Printed text is visible at the top-left edge of the page; no crop applied. Date in post front matter is a publication date only.",
+      "notes": "Photo supplied via chat, downscaled to <=2000px; true original filename and date unrecorded. Title proposed by GitHub Copilot and approved by Sean, 21 Dec 2026. Published as one work spanning the two-page spread, as confirmed by Sean. Subject/motif provisional. Printed text is visible at the top-left edge of the page; no crop applied. Primary image replaced 21 Dec 2026 with a later photograph of the reworked spread, as directed by Sean; the earlier photograph is retained as an alternate asset. Date in post front matter is a publication date only.",
       "source_records": ["artist-supplied-2026-12"]
     },
     "artwork_id": "lv-artwork-pink-haired-woman-among-caricatured-faces"
@@ -3107,5 +3115,34 @@
       "source_records": ["artist-supplied-2026-12"]
     },
     "artwork_id": "lv-artwork-small-face-beneath-orange-swirl"
+  },
+  {
+    "title": "Maelstrom in Dreams",
+    "slug": "maelstrom-in-dreams",
+    "original_title": null,
+    "proposed_title": null,
+    "classification": { "type": "drawing", "confidence": 0.5 },
+    "curatorial_status": "curatorial-review",
+    "subjects": ["visages-masks"],
+    "motifs": [{ "id": "eyes-gaze", "confidence": 0.5 }],
+    "themes": [],
+    "constellations": [],
+    "relationships": [],
+    "assets": [
+      {
+        "role": "primary",
+        "path": "/posts/maelstrom-in-dreams/image.jpg",
+        "original_filename": "image-2.jpg (chat attachment, batch 3)",
+        "asset_capture_date": null,
+        "confidence": 0.95,
+        "alt": "Two-page spread: pale pencil and gray-washed faces swirling around a large spiral with an eye at the left, and at the right a black-outlined profile beside a woman with a tall red-orange swept hairdo, an eye above them and red and brown spheres against a blue wash."
+      }
+    ],
+    "provenance": {
+      "artwork_creation_date": null,
+      "notes": "Photo supplied via chat, downscaled to <=2000px; true original filename and date unrecorded. Title supplied by Sean, 21 Dec 2026. Published as a spread, one work. Subject/motif provisional. A handwritten mark at the lower right looks like a date; not transcribed. Date in post front matter is a publication date only.",
+      "source_records": ["artist-supplied-2026-12"]
+    },
+    "artwork_id": "lv-artwork-maelstrom-in-dreams"
   }
 ]
