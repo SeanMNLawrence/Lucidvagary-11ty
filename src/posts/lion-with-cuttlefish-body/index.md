@@ -7,5 +7,5 @@ artworkId: "lv-artwork-lion-with-cuttlefish-body"
 medium: ["ink", "watercolor", "pastel"]
 stage: spore
 image: "/posts/lion-with-cuttlefish-body/image.jpg"
-pinned: true
+featured: true
 ---

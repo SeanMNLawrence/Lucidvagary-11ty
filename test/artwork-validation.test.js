@@ -11,9 +11,9 @@ const { relatedArtworks } = require("../src/_data/artworkRelations");
 
 const validationVocabulary = { ...vocabulary, constellations };
 
-test("catalogue has 77 unique artworks and 79 assigned digital assets", () => {
+test("catalogue has 77 unique artworks and 80 assigned digital assets", () => {
   assert.equal(records.length, 77);
-  assert.equal(records.reduce((count, artwork) => count + artwork.assets.length, 0), 79);
+  assert.equal(records.reduce((count, artwork) => count + artwork.assets.length, 0), 80);
   assert.equal(new Set(records.map((artwork) => artwork.slug)).size, 77);
   assert.equal(new Set(records.map((artwork) => artwork.artwork_id)).size, 77);
   assert.ok(records.every((artwork) => artwork.artwork_id.startsWith("lv-artwork-")));
