@@ -1,0 +1,93 @@
+{
+  "status": "DRAFT - awaiting curator decision. Not part of the build; nothing here is approved.",
+  "batch_note": "Prepared from chat attachments image-1..image-5 (already downscaled to <=2000px by the chat; no original filenames or capture dates available). Orientation of all five checked: EXIF 1, upright. A crude perceptual-hash comparison against existing images found no near-duplicates; curator must confirm each is a new work and not an alternate asset of an existing one. Source copies are in artwork-source-archive/batch-2-chat-attachments/.",
+  "open_decisions_for_every_record": [
+    "Is this a new Artwork, or an alternate asset/variant of an existing work?",
+    "Provide approved title (title stays null until approved; proposed_title is only a descriptive suggestion).",
+    "Series/constellation membership (none proposed).",
+    "Artwork creation date and original filename.",
+    "Final curatorial_status and retention decision."
+  ],
+  "records": [
+    {
+      "draft_ref": "batch2-01",
+      "source": "artwork-source-archive/batch-2-chat-attachments/image-1.jpg",
+      "title": null,
+      "proposed_title": null,
+      "classification": { "type": "drawing", "confidence": 0.5 },
+      "curatorial_status": "curatorial-review",
+      "subjects": ["animals-hybrids"],
+      "motifs": [{ "id": "eyes-gaze", "confidence": 0.5 }],
+      "themes": [],
+      "relationships": [],
+      "medium": ["ink", "watercolor", "pencil"],
+      "alt": "Ink and watercolor drawing of a horned, toothy creature with dark eyes in olive green at lower left, beside a pale green circle containing a line-drawn skull-like face, against orange, blue, pink and ochre washes inside a scribbled dark border; a yellow ribbon runs down the left edge.",
+      "alt_confidence": 0.75,
+      "uncertainty": "Photographed in a bound sketchbook with ribbon visible; may need cropping. Subject family is provisional; two figures (creature and skull-like face) may be separate works or one composite."
+    },
+    {
+      "draft_ref": "batch2-02",
+      "source": "artwork-source-archive/batch-2-chat-attachments/image-2.jpg",
+      "title": null,
+      "proposed_title": null,
+      "classification": { "type": "sketch", "confidence": 0.5 },
+      "curatorial_status": "curatorial-review",
+      "subjects": ["composite-worlds"],
+      "motifs": [{ "id": "figures-bodies", "confidence": 0.4 }],
+      "themes": [],
+      "relationships": [],
+      "medium": ["pastel or crayon", "charcoal", "ink"],
+      "alt": "Two-page spread: blue, orange and yellow pastel on the left and black charcoal smudges on the right, with a row of small scribbled ink figures standing along a horizon line across the top of both pages.",
+      "alt_confidence": 0.8,
+      "uncertainty": "Spread across a gutter; curator to decide whether to publish as one work or two pages. Photo has a cool colour cast."
+    },
+    {
+      "draft_ref": "batch2-03",
+      "source": "artwork-source-archive/batch-2-chat-attachments/image-3.jpg",
+      "title": null,
+      "proposed_title": null,
+      "classification": { "type": "drawing", "confidence": 0.5 },
+      "curatorial_status": "curatorial-review",
+      "subjects": ["visages-masks"],
+      "motifs": [{ "id": "eyes-gaze", "confidence": 0.6 }],
+      "themes": [],
+      "relationships": [],
+      "medium": ["ink", "watercolor", "pastel or crayon", "pencil"],
+      "alt": "Two-page spread: a woman with pink hair and an orange sweater looks out at the viewer, flanked by caricatured animal-like and elderly faces with raised fists, in front of a row of colored buildings and large eyes along the top, on an orange ground.",
+      "alt_confidence": 0.8,
+      "uncertainty": "Spread across a gutter; printed text is visible at the top-left edge of the page. Curator to decide single work versus two pages and any crop."
+    },
+    {
+      "draft_ref": "batch2-04",
+      "source": "artwork-source-archive/batch-2-chat-attachments/image-4.jpg",
+      "title": null,
+      "proposed_title": null,
+      "classification": { "type": "drawing", "confidence": 0.55 },
+      "curatorial_status": "curatorial-review",
+      "subjects": ["animals-hybrids"],
+      "motifs": [{ "id": "eyes-gaze", "confidence": 0.4 }],
+      "themes": [],
+      "relationships": [],
+      "medium": ["ink", "watercolor", "pastel or crayon"],
+      "alt": "Tall folded page: a lion's head above a cuttlefish body with trailing tentacles, joined at the fold, on a blue striped background with a yellow border and a red heart in each corner.",
+      "alt_confidence": 0.85,
+      "uncertainty": "Photographed on a dark surface; needs cropping. The fold may be a deliberate join of two images. Possible relation to the Hybrid Bestiary constellation is not proposed without curator approval."
+    },
+    {
+      "draft_ref": "batch2-05",
+      "source": "artwork-source-archive/batch-2-chat-attachments/image-5.jpg",
+      "title": null,
+      "proposed_title": null,
+      "classification": { "type": "drawing", "confidence": 0.5 },
+      "curatorial_status": "curatorial-review",
+      "subjects": ["visages-masks"],
+      "motifs": [{ "id": "eyes-gaze", "confidence": 0.4 }],
+      "themes": [],
+      "relationships": [],
+      "medium": ["pastel or crayon", "watercolor", "ink", "pencil"],
+      "alt": "Mixed-media drawing of a small pale face with a dark nose and closed mouth at lower right, beneath a large orange and yellow swirl, with a fringe of ink lines, grey pencil shading on the left and blue and red striped bands at the right.",
+      "alt_confidence": 0.7,
+      "uncertainty": "A handwritten mark at the lower edge looks like a date but is hard to read; not transcribed. The face appears inverted relative to the swirl, so orientation should be confirmed by the curator."
+    }
+  ]
+}
